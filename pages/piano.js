@@ -69,7 +69,8 @@ function Projects(props) {
   }
 
   const { title, image } = props
-  const description = `I began playing the <strong>piano</strong> at age four, attending special music school and training under Natela Mchedlishvili. Classically trained, I especially enjoy the works of romantic composers including Chopin, Liszt, and <strong>Scriabin</strong>. Currently, all my efforts are concentrated in preparing <a href="https://youtu.be/DpizevH7zeE?si=-m840yPJ3h2MCABU" target="_blank" rel="noopener noreferrer">Scriabin's Piano Concerto</a>, which I will perform in December 2026 with the University Symphony Orchestra.`
+  const description = `I began playing the <strong>piano</strong> at age four, attending special music school and training under Natela Mchedlishvili. Classically trained, I especially enjoy the works of romantic composers including Chopin, Liszt, and <strong>Scriabin</strong>. As a winner of the UChicago Concerto Competition, I performed
+    <a href="https://www.youtube.com/watch?v=DQQ2AioUBlU&t=1200s" target="_blank" rel="noopener noreferrer">Scriabin's Piano Concerto</a> with the University Symphony Orchestra in December 2026.`
 
   return (
     <>

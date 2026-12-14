@@ -62,7 +62,7 @@ function About(props) {
           >
             <strong>Hey, I'm Isaac Cohen. </strong>
             
-            I'm a sophomore at <strong>UChicago</strong> studying 
+            I'm a junior at <strong>UChicago</strong> studying 
             math, stats, and psychology.
           </Paragraph>
           <Paragraph>
