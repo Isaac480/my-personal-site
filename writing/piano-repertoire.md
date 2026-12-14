@@ -68,12 +68,12 @@ Chopin – Etude in C sharp minor, Op. 10 No. 4
   Poulenc – Sonata for Piano Four Hands (with Alexander Licudine)
 </a><br>
 
-<a href="https://www.youtube.com/watch?v=BZf0aHLbiVk" target="_blank" rel="noopener noreferrer">
-  Rachmaninoff – Etude-Tableau, Op. 39 No. 6 “Little Red Riding Hood”
+<a href="https://www.youtube.com/watch?v=UHFNKztDiHg" target="_blank" rel="noopener noreferrer">
+  Rachmaninoff – Etude-Tableau No. 2
 </a><br>
 
 <a href="https://www.youtube.com/watch?v=UHFNKztDiHg" target="_blank" rel="noopener noreferrer">
-  Rachmaninoff – Etudes-Tableaux No. 2, No. 6
+  Rachmaninoff – Etude-Tableau, Op. 39 No. 6 “Little Red Riding Hood”
 </a><br>
 
 <a href="https://www.youtube.com/watch?v=vc_bF7cBGI0" target="_blank" rel="noopener noreferrer">
@@ -86,7 +86,11 @@ Chopin – Etude in C sharp minor, Op. 10 No. 4
 
 ## 2020
 <a href="https://www.youtube.com/watch?v=hrt7Z3HO3D8" target="_blank" rel="noopener noreferrer">
-  Bach – WTC I No. 17 in A-flat Major; Beethoven – Sonata No. 6 in F Major
+  Bach – WTC I No. 17 in A-flat Major
+</a><br>
+
+<a href="https://www.youtube.com/watch?v=hrt7Z3HO3D8" target="_blank" rel="noopener noreferrer">
+  Beethoven – Sonata No. 6 in F Major
 </a><br>
 
 <a href="https://www.youtube.com/watch?v=TvEZsDnWeGI" target="_blank" rel="noopener noreferrer">
@@ -160,7 +164,11 @@ Chopin – Etude in C sharp minor, Op. 10 No. 4
 
 ## 2014
 <a href="https://www.youtube.com/watch?v=kVscbaaukpM" target="_blank" rel="noopener noreferrer">
-  Bach – Invention in G Minor; Grieg – Butterfly
+  Bach – Invention in G Minor
+</a><br>
+
+<a href="https://www.youtube.com/watch?v=kVscbaaukpM" target="_blank" rel="noopener noreferrer">
+  Grieg – Butterfly
 </a><br>
 
 ## 2013
@@ -170,5 +178,9 @@ Chopin – Etude in C sharp minor, Op. 10 No. 4
 
 ## 2012
 <a href="https://www.youtube.com/watch?v=j2bVEmqt6nY" target="_blank" rel="noopener noreferrer">
-  Mozart – Variations from The Magic Flute; Debussy – Le Petit Nègre
+  Mozart – Variations from The Magic Flute
+</a><br>
+
+<a href="https://www.youtube.com/watch?v=j2bVEmqt6nY" target="_blank" rel="noopener noreferrer">
+  Debussy – Le Petit Nègre
 </a><br>
