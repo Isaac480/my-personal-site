@@ -14,7 +14,9 @@ date: "2026-12-13"
   Dvořák – Piano Trio No. 4 “Dumky”
 </a><br>
 
-Chopin – Etude in C-sharp Minor, Op. 10 No. 4
+<span>
+  Chopin – Etude in C-sharp Minor, Op. 10 No. 4
+</span><br>
 
 <a href="https://www.youtube.com/watch?v=nUp5PU0p414" target="_blank" rel="noopener noreferrer">
   Beethoven – Piano Trio, Op. 97 “Archduke”
@@ -45,23 +47,35 @@ Chopin – Etude in C-sharp Minor, Op. 10 No. 4
   Liszt – Réminiscences de Don Juan
 </a><br>
 
-Scriabin – Etude in C-sharp Minor, Op. 42 No. 5
+<span>
+  Scriabin – Etude in C-sharp Minor, Op. 42 No. 5
+</span><br>
 
 ## 2024
-Kapustin – 8 Concert Etudes, Op. 40: III. Toccatina
+<span>
+  Kapustin – 8 Concert Etudes, Op. 40: III. Toccatina
+</span><br>
 
-Bach – Prelude and Fugue No. 21 in B-flat Major, BWV 866 (WTC I)
+<span>
+  Bach – Prelude and Fugue No. 21 in B-flat Major, BWV 866 (WTC I)
+</span><br>
 
-Chopin – Ballade No. 1 in G Minor, Op. 23
+<span>
+  Chopin – Ballade No. 1 in G Minor, Op. 23
+</span><br>
 
 ## 2023
 <a href="https://www.youtube.com/watch?v=Ce6xPauohv0" target="_blank" rel="noopener noreferrer">
   Chopin – Fantasie in F Minor, Op. 49
 </a><br>
 
-Chopin – Etude in C Major, Op. 10 No. 1
+<span>
+  Chopin – Etude in C Major, Op. 10 No. 1
+</span><br>
 
-Scriabin – Piano Sonata No. 4 in F-sharp Major, Op. 30
+<span>
+  Scriabin – Piano Sonata No. 4 in F-sharp Major, Op. 30
+</span><br>
 
 ## 2022
 <a href="https://www.youtube.com/watch?v=UbNgaHvdqR4" target="_blank" rel="noopener noreferrer">
