@@ -5,4 +5,10 @@ image: /static/images/writing.jpeg
 date: "2024-01-01"
 ---
 
-Content coming soon.
+## 2026
+Scriabin Piano Concerto in F Minor 
+
+
+
+
+
