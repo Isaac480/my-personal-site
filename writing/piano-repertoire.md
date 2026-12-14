@@ -26,6 +26,23 @@ date: "2026-12-13"
   Beethoven Piano Trio, Op. 97 "Archduke"
 </a>
 
+<a href="https://youtu.be/0YJdoshrJYE?si=UYXsjS-38HTIwHEM" target="_blank" rel="noopener noreferrer">
+  Mendelssohn Piano Trio no. 2 in C Minor
+</a>
+
+<a href="https://www.youtube.com/watch?v=m2IKchn7dss" target="_blank" rel="noopener noreferrer">
+  Schumann - Fantasiestücke (8 Fantasy Pieces) Op. 12
+</a>
+
+<a href="https://www.youtube.com/watch?v=m1uRCputFRU" target="_blank" rel="noopener noreferrer">
+  Prokofiev Sonata for Flute and Piano in D Major, op. 94
+</a>
+
+## 2025
+<a href="" target="_blank" rel="noopener noreferrer">
+  
+</a>
+
 <a href="" target="_blank" rel="noopener noreferrer">
   
 </a>
