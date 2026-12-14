@@ -7,28 +7,29 @@ date: "2026-12-13"
 
 ## 2026
 <a href="https://www.youtube.com/watch?v=DQQ2AioUBlU&t=1200s" target="_blank" rel="noopener noreferrer">
-  Scriabin – Piano Concerto in F# Minor
+  Scriabin – Piano Concerto in F-sharp Minor
 </a><br>
 
 <a href="https://youtu.be/AWKN3OOmS2A?si=Fhu_dNQiUZbPCOO4" target="_blank" rel="noopener noreferrer">
   Dvořák – Piano Trio No. 4 “Dumky”
 </a><br>
-Chopin – Etude in C sharp minor, Op. 10 No. 4 
+
+Chopin – Etude in C-sharp Minor, Op. 10 No. 4
 
 <a href="https://www.youtube.com/watch?v=nUp5PU0p414" target="_blank" rel="noopener noreferrer">
-  Beethoven Piano Trio, Op. 97 "Archduke"
+  Beethoven – Piano Trio, Op. 97 “Archduke”
 </a><br>
 
 <a href="https://youtu.be/0YJdoshrJYE?si=UYXsjS-38HTIwHEM" target="_blank" rel="noopener noreferrer">
-  Mendelssohn Piano Trio no. 2 in C Minor
+  Mendelssohn – Piano Trio No. 2 in C Minor
 </a><br>
 
 <a href="https://www.youtube.com/watch?v=m2IKchn7dss" target="_blank" rel="noopener noreferrer">
-  Schumann - Fantasiestücke (8 Fantasy Pieces) Op. 12
+  Schumann – Fantasiestücke, Op. 12
 </a><br>
 
 <a href="https://www.youtube.com/watch?v=m1uRCputFRU" target="_blank" rel="noopener noreferrer">
-  Prokofiev Sonata for Flute and Piano in D Major, op. 94
+  Prokofiev – Sonata for Flute and Piano in D Major, Op. 94
 </a><br>
 
 <a href="https://www.youtube.com/watch?v=hCe_vcRjrlQ" target="_blank" rel="noopener noreferrer">
@@ -94,6 +95,8 @@ Scriabin – Piano Sonata No. 4 in F-sharp Major, Op. 30
 <a href="https://www.youtube.com/watch?v=MWoxPx1Jxr0" target="_blank" rel="noopener noreferrer">
   Mozart – Piano Concerto No. 17 in G Major, K. 453
 </a><br>
+
+*From 2020 and earlier, only repertoire with a video recording is listed.*
 
 ## 2020
 <a href="https://www.youtube.com/watch?v=hrt7Z3HO3D8" target="_blank" rel="noopener noreferrer">
