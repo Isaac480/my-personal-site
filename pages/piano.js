@@ -107,7 +107,7 @@ function Projects(props) {
   <figure className={styles.videoFigure}>
     <div className={styles.videoWrapper}>
       <video
-        src="/static/video/Mozart-clip.mp4"
+        src="/static/video/Scriabin-clip.mov"
         className={styles.video}
         controls
         playsInline
@@ -115,7 +115,7 @@ function Projects(props) {
       />
     </div>
     <figcaption className={styles.caption}>
-      Mozart Piano Concerto No. 17 - 2022 Kaufman Concerto Competition Winners Recital
+      Scriabin Piano Concerto with the UChicago Symphony Orchestra
     </figcaption>
   </figure>
 
