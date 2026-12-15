@@ -102,7 +102,7 @@ function Podcasts(props) {
           <li><strong>Mile</strong> – 4:11.88</li>
           <li><strong>3000m</strong> – 8:25.47</li>
           <li><strong>5000m</strong> - 14:56.79</li>
-          <li><strong>8k XC</strong> – 25:09.6</li>
+          <li><strong>8k XC</strong> – 24:37.0</li>
         </ul>
       </>
     </>
